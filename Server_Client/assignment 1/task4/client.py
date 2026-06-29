@@ -26,7 +26,7 @@ def sending_message(message):
     print("Recived from the Server -->", sent_from_server)
 
 
-# Task 4: ask the user how many hours they worked, send it to the server
+# Task 4
 hours_worked = input("Enter hours worked: ")
 sending_message(hours_worked)
 sending_message("Terminate")
